@@ -246,11 +246,3 @@ São realizados **109 testes por algoritmo**, totalizando **327 verificações a
 Os resultados são comparados com a ordenação de referência fornecida pelo Java, utilizando `Arrays.sort()` apenas para validação.
 
 ---
-
-## 📝 Exemplo de Execução
-
-Considere o vetor:
-
-```text
-[7, 2, 9, 4, 1, 6]
-``
